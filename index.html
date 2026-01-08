@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amanda Simplicio - Portfólio de Pesquisa em Química</title>
+    <meta name="description" content="Amanda Simplicio - Estudante Brasileira de Química | Pesquisa & Inovação em Biotecnologia e Sustentabilidade">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">AS.</span>
+            </a>
+            
+            <div class="nav-menu" id="navMenu">
+                      <a href="#home" class="nav-link" data-i18n="navHome">Home</a>
+                <a href="#about" class="nav-link" data-i18n="navAbout">Sobre</a>
+                <a href="#passions" class="nav-link" data-i18n="navPassions">Paixões</a>
+                <a href="#research" class="nav-link" data-i18n="navResearch">Pesquisa</a>
+                <a href="#awards" class="nav-link" data-i18n="navAwards">Prêmios</a>
+                <a href="#news" class="nav-link" data-i18n="navMedia">Mídia</a>>
+                <a href="#contact" class="nav-link" data-i18n="navContact">Contato</a>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="pt" onclick="changeLanguage('pt')">
+                        <img src="https://flagcdn.com/w20/br.png" alt="PT"> PT
+                    </button>
+                    <button class="lang-btn" data-lang="en" onclick="changeLanguage('en')">
+                        <img src="https://flagcdn.com/w20/us.png" alt="EN"> EN
+                    </button>
+                </div>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="floating-molecules">
+                <div class="molecule molecule-1"></div>
+                <div class="molecule molecule-2"></div>
+                <div class="molecule molecule-3"></div>
+                <div class="molecule molecule-4"></div>
+                <div class="molecule molecule-5"></div>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-right">
+                <h1 class="hero-title">
+                    <span class="title-line">Amanda Simplicio</span>
+                </h1>
+                <p class="hero-subtitle" data-i18n="heroSubtitle">Estudante de Química | Solucionadora de Problemas | Inovadora em Pesquisa</p>
+                <p class="hero-tagline" data-i18n="heroTagline">Apaixonada por pesquisa científica, inovação sustentável e a interseção entre ciência e sociedade.</p>>
+                <p class="hero-location">
+                    <i class="fas fa-map-marker-alt"></i> Umuarama, Paraná, Brasil
+                </p>
+                <div class="hero-buttons">
+                    <a href="#research" class="btn btn-primary">
+                        <span data-i18n="heroBtnResearch">Explore Minha Pesquisa</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span data-i18n="heroBtnContact">Entre em Contato</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/amanda-simplicio-dos-santos-sousa-197673336/" target="_blank" class="social-link" data-aos="fade-up" data-aos-delay="100">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://instagram.com/ams1mp" target="_blank" class="social-link" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="mailto:amanda.simplicio.contact@gmail.com" class="social-link" data-aos="fade-up" data-aos-delay="300">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image" data-aos="fade-left">
+                <img src="images/hero_lab.jpg" alt="Amanda Simplicio no laboratório">
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p data-i18n="scrollText">Role para explorar</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label" data-i18n="aboutLabel">Conheça-me</span>
+                <h2 class="section-title" data-i18n="aboutTitle">Sobre Mim</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-frame">
+                        <img src="images/profile_portrait_glasses.jpg" alt="Amanda Simplicio" class="profile-image">
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+                
+                <div class="about-text" data-aos="fade-left">
+                    <p class="about-intro" data-i18n="aboutP1">
+                        Sou uma estudante brasileira de Química com uma paixão profunda por pesquisa científica, 
+                        especificamente no desenvolvimento de formulações inovadoras e sustentáveis. Meu trabalho no 
+                        laboratório é movido pela curiosidade e pelo desejo de encontrar soluções criativas para desafios complexos.
+                    </p>
+                    
+                    <p class="about-description" data-i18n="aboutP2">
+                        Além do laboratório, sou uma colecionadora de momentos. Fotografo exclusivamente com filme para 
+                        valorizar a paciência e a ação deliberada. Acredito que problemas podem ser resolvidos com ciência, 
+                        mas também com doçura—como um bom brigadeiro.
+                    </p>
+                    
+                    <p class="about-description" data-i18n="aboutP3">
+                        Sou uma pesquisadora obsessiva de fatos aleatórios, fã de Taylor Swift e da Scuderia Ferrari. 
+                        Acredito que a verdadeira medida de um cientista reside em sua capacidade de traduzir ciência 
+                        complexa em soluções que beneficiam a sociedade.
+                    </p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-item" data-aos="fade-up" data-aos-delay="100">
+                            <div class="highlight-icon">
+                                <i class="fas fa-flask"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4 data-i18n="aboutFocus">Foco de Pesquisa</h4>
+                                <p data-i18n="aboutFocusText">Biotecnologia & Sustentabilidade</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-item" data-aos="fade-up" data-aos-delay="200">
+                            <div class="highlight-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4 data-i18n="aboutRecognition">Reconhecimento</h4>
+                                <p data-i18n="aboutRecognitionText">10+ Prêmios Nacionais e Internacionais</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-item" data-aos="fade-up" data-aos-delay="300">
+                            <div class="highlight-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="highlight-content">
+                                <h4 data-i18n="aboutInnovation">Inovação</h4>
+                                <p data-i18n="aboutInnovationText">Combinando ciência & criatividade</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="stat-number" data-target="3">0</div>
+                            <div class="stat-label" data-i18n="aboutStatProjects">Projetos de Pesquisa</div>
+                        </div>
+                        <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+                            <div class="stat-number" data-target="10">0</div>
+                            <div class="stat-label" data-i18n="aboutStatAwards">Prêmios</div>
+                        </div>
+                        <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+                            <div class="stat-number" data-target="2">0</div>
+                            <div class="stat-label" data-i18n="aboutStatPublications">Publicações</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Passions Section -->
+    <section id="passions" class="section passions-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label" data-i18n="passionsLabel">O que me move</span>
+                <h2 class="section-title" data-i18n="passionsTitle">Algumas Paixões</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="passions-grid">
+                <!-- Taylor Swift -->
+                <div class="passion-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="passion-image">
+                        <img src="images/taylor_1.jpg" alt="Taylor Swift" loading="lazy">
+                        <div class="passion-overlay">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                    <div class="passion-content">
+                        <h3><i class="fas fa-music"></i> <span data-i18n="passionTaylorTitle">Taylor Swift</span></h3>
+                        <p data-i18n="passionTaylorText">Cantando 'You're On Your Own, Kid' e colecionando pulseiras da amizade. Um lembrete de que navegamos as mudanças da vida com resiliência.</p>
+                        <blockquote class="passion-quote" data-i18n="passionTaylorQuote">"Tudo o que você perde é um passo que você dá."</blockquote>
+                        <a href="https://open.spotify.com/intl-pt/track/4D7BCuvgdJlYvlX5WlN54t?si=aba8a244b9fe4efb" target="_blank" class="passion-link">
+                            <i class="fab fa-spotify"></i> <span data-i18n="passionTaylorLink">Ouvir 'You're On Your Own, Kid'</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Fotografia Analógica -->
+                <div class="passion-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="passion-image">
+                        <img src="images/analog_camera.jpg" alt="Fotografia Analógica" loading="lazy">
+                        <div class="passion-overlay">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                    </div>
+                    <div class="passion-content">
+                        <h3><i class="fas fa-camera"></i> <span data-i18n="passionPhotoTitle">Fotografia Analógica</span></h3>
+                        <p data-i18n="passionPhotoText">Capturando o mundo através da minha Kodak Ektar H35. Valorizando a paciência, memórias tangíveis e a beleza do imperfeito.</p>
+                        <blockquote class="passion-quote" data-i18n="passionPhotoQuote">"Fotografar é prender a respiração, quando todas as faculdades convergem para capturar a realidade fugaz."</blockquote>
+                    </div>
+                </div>
+                
+                <!-- Fórmula 1 -->
+                <div class="passion-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="passion-image">
+                        <img src="images/f1_leclerc_win.jpg" alt="Fórmula 1" loading="lazy">
+                        <div class="passion-overlay">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                    </div>
+                    <div class="passion-content">
+                        <h3><i class="fas fa-flag-checkered"></i> <span data-i18n="passionF1Title">Fórmula 1</span></h3>
+                        <p data-i18n="passionF1Text">Torcendo pela Scuderia Ferrari e Charles Leclerc. É sobre estratégia, velocidade e a busca implacavel pela vitória.</p>
+                        <blockquote class="passion-quote" data-i18n="passionF1Quote">"Dedicação e esforço são os únicos caminhos para o sucesso." - Enzo Ferrari</blockquote>
+                    </div>
+                </div>
+                
+                <!-- Leitura -->
+                <div class="passion-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="passion-image">
+                        <img src="images/book_evelyn.png" alt="Leitura" loading="lazy">
+                        <div class="passion-overlay">
+                            <i class="fas fa-book"></i>
+                        </div>
+                    </div>
+                    <div class="passion-content">
+                        <h3><i class="fas fa-book"></i> <span data-i18n="passionReadingTitle">Leitura</span></h3>
+                        <p data-i18n="passionReadingText">Atualmente obcecada por 'Os Sete Maridos de Evelyn Hugo'. Explorando narrativas complexas e resiliência humana.</p>
+                        <blockquote class="passion-quote" data-i18n="passionReadingQuote">"Não ignore metade de mim para que eu possa caber em uma caixa." - Evelyn Hugo</blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="section research-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label" data-i18n="researchLabel">Principais Projetos</span>
+                <h2 class="section-title" data-i18n="researchTitle">Pesquisa & Inovação</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="research-grid">
+                <!-- NEOM Project -->
+                <div class="research-card featured" data-aos="fade-up" data-aos-delay="100">
+                    <div class="research-image">
+                        <img src="images/research_neom.jpg" alt="Projeto NEOM" loading="lazy">
+                        <div class="research-badge" data-i18n="researchBadgeAwarded">Premiado</div>
+                    </div>
+                    <div class="research-content">
+                        <div class="research-tags">
+                            <span class="tag" data-i18n="tagBiotech">Biotecnologia</span>
+                            <span class="tag" data-i18n="tagSustainability">Sustentabilidade</span>
+                            <span class="tag" data-i18n="tagAwarded">Premiado</span>
+                        </div>
+                        <h3 data-i18n="researchNeomTitle">NEOM: NanoBioinseticida</h3>
+                        <p data-i18n="researchNeomDesc">Desenvolvi um bioinseticida sustentável à base de óleo de Melaleuca para controle de formigas cortadeiras, reduzindo o uso de pesticidas químicos.</p>
+                        
+                        <div class="research-awards">
+                            <h4><i class="fas fa-trophy"></i> <span data-i18n="researchAwards">Prêmios:</span></h4>
+                            <ul>
+                                <li>🥇 1º Lugar FECET</li>
+                                <li>🥉 3º Lugar MOSTRATEC</li>
+                                <li>📄 Publicação JBCS</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="research-links">
+                            <a href="https://youtu.be/Drtz37cjN-w" target="_blank" class="btn-research btn-video">
+                                <i class="fab fa-youtube"></i>
+                                <span data-i18n="btnWatchVideo">Assistir Vídeo</span>
+                            </a>
+                            <a href="https://dx.doi.org/10.21577/0103-5053.20250126" target="_blank" class="btn-research btn-article">
+                                <i class="fas fa-file-alt"></i>
+                                <span data-i18n="btnReadArticle">Ler Artigo</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Alecrim Project -->
+                <div class="research-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="research-image">
+                        <img src="images/research_alecrim.jpg" alt="Pesquisa Alecrim" loading="lazy">
+                    </div>
+                    <div class="research-content">
+                        <div class="research-tags">
+                            <span class="tag" data-i18n="tagNaturalProducts">Produtos Naturais</span>
+                            <span class="tag" data-i18n="tagGreenChemistry">Química Verde</span>
+                        </div>
+                        <h3 data-i18n="researchAlecrimTitle">Potencial Antioxidante de Rosmarinus e Salvia</h3>
+                        <p data-i18n="researchAlecrimDesc">Estudo sobre a obtenção de extratos oleosos de duas variedades de alecrim para verificar sua atividade antioxidante, com potencial para aplicações nas indústrias alimentícia, farmacêutica e cosmética.</p>
+                    </div>
+                </div>
+                
+                <!-- Lúpulo Project -->
+                <div class="research-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="research-image">
+                        <img src="images/research_lupulo.jpg" alt="Pesquisa Lúpulo" loading="lazy">
+                    </div>
+                    <div class="research-content">
+                        <div class="research-tags">
+                            <span class="tag" data-i18n="tagFormulation">Formulação</span>
+                            <span class="tag" data-i18n="tagBioInnovation">Bio-inovação</span>
+                        </div>
+                        <h3 data-i18n="researchLupuloTitle">Extração de Óleos e Extratos de Lúpulo</h3>
+                        <p data-i18n="researchLupuloDesc">Otimização da extração de compostos do lúpulo (Humulus lupulus) usando ultrassom, visando aplicações na indústria cervejeira e outras áreas, devido às suas propriedades antioxidantes e anti-inflam atórias.</p>                        
+                        <div class="research-links">
+                            <a href="https://dx.doi.org/10.22533/at.ed.3173412307123" target="_blank" class="btn-research btn-article">
+                                <i class="fas fa-file-alt"></i>
+                                <span data-i18n="btnReadArticle">Ler Artigo</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section id="awards" class="section awards-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label" data-i18n="awardsLabel">Reconhecimento</span>
+                <h2 class="section-title" data-i18n="awardsTitle">Prêmios & Honrarias</h2>
+                <p class="section-subtitle" data-i18n="awardsSubtitle">Feiras de Ciências, Olimpíadas e Competições</p>
+                <div class="section-divider"></div>
+                <blockquote class="section-quote" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-quote-left"></i>
+                    <span data-i18n="awardsQuote">"Investigar é criar novos conhecimentos."</span>
+                    <span class="quote-author" data-i18n="awardsQuoteAuthor">- Neil Armstrong</span>
+                </blockquote>
+            </div>
+            
+            <div class="awards-timeline">
+                <!-- 2026 -->
+                <div class="award-year-group" data-aos="fade-up">
+                    <div class="year-marker">2026</div>
+                    <div class="award-cards">
+                        <div class="award-card">
+                            <div class="award-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2026_1_title">Finalista</h4>
+                                <p class="award-org" data-i18n="award_org_febrace">FEBRACE</p>
+                                <p class="award-description" data-i18n="award2026_1_desc">Feira Brasileira de Ciências e Engenharia (Projeto NEOM)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 2025 -->
+                <div class="award-year-group" data-aos="fade-up">
+                    <div class="year-marker">2025</div>
+                    <div class="award-cards">
+                        <div class="award-card highlight">
+                            <div class="award-icon gold">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2025_1_title">3º Lugar - Ciências Animais e Plantas</h4>
+                                <p class="award-org" data-i18n="award_org_mostratec">MOSTRATEC</p>
+                                <p class="award-description" data-i18n="award2025_1_desc">Mostra Internacional de Ciência e Tecnologia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="award-card highlight">
+                            <div class="award-icon gold">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2025_2_title">1º Lugar - Ciências Agrárias & 1º Lugar Geral</h4>
+                                <p class="award-org" data-i18n="award_org_fitec">FITEC</p>
+                                <p class="award-description" data-i18n="award2025_2_desc">Destaque por Rigor Metodológico</p>
+                            </div>
+                        </div>
+                        
+                        <div class="award-card highlight">
+                            <div class="award-icon gold">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2025_3_title">1º Lugar - Ciências Agrárias</h4>
+                                <p class="award-org" data-i18n="award_org_fecet">FECET</p>
+                                <p class="award-description" data-i18n="award2025_3_desc">Feira de Ciências Engenharia e Tecnologia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="award-card highlight">
+                            <div class="award-icon gold">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2025_4_title">1º Lugar Geral</h4>
+                                <p class="award-org" data-i18n="award_org_mociu">MOCIU</p>
+                                <p class="award-description" data-i18n="award2025_4_desc">Mostra de Ciências de Umuarama</p>
+                            </div>
+                        </div>
+                        
+                        <div class="award-card">
+                            <div class="award-icon bronze">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2025_5_title">Medalha de Bronze Nacional e Prata Regional</h4>
+                                <p class="award-org" data-i18n="award2025_5_org">Matemática sem Fronteiras</p>
+                                <p class="award-description" data-i18n="award2025_5_desc">Olimpíada Internacional de Matemática</p>
+                            </div>
+                        </div>
+                        
+                        <div class="award-card highlight">
+                            <div class="award-icon gold">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2025_6_title">Medalha de Ouro Internacional</h4>
+                                <p class="award-org" data-i18n="award2025_6_org">Olímpiada Brasileira do Oceano (O2)</p>
+                                <p class="award-description" data-i18n="award2025_6_desc">Competição Nacional/Internacional</p>
+                            </div>
+                        </div>
+                        
+                        <div class="award-card">
+                            <div class="award-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2025_7_title">Participação</h4>
+                                <p class="award-org" data-i18n="award_org_onhb">ONHB</p>
+                                <p class="award-description" data-i18n="award2025_7_desc">Olimpíada Nacional em História do Brasil</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 2024 -->
+                <div class="award-year-group" data-aos="fade-up">
+                    <div class="year-marker">2024</div>
+                    <div class="award-cards">
+                        <div class="award-card highlight">
+                            <div class="award-icon gold">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2024_1_title">Medalha de Ouro Nacional</h4>
+                                <p class="award-org" data-i18n="award2025_6_org">Olímpiada Brasileira do Oceano (O2)</p>
+                                <p class="award-description" data-i18n="award2024_1_desc">Competição Nacional</p>
+                            </div>
+                        </div>
+                        
+                        <div class="award-card">
+                            <div class="award-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2024_2_title">Finalista para Seletiva Internacional</h4>
+                                <p class="award-org" data-i18n="award_org_oba">OBA</p>
+                                <p class="award-description" data-i18n="award2024_2_desc">Olimpíada Brasileira de Astronomia e Astronautica</p>
+                            </div>
+                        </div>
+                        
+                        <div class="award-card">
+                            <div class="award-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2025_7_title">Participação</h4>
+                                <p class="award-org" data-i18n="award_org_obq">OBQ</p>
+                                <p class="award-description" data-i18n="award2024_4_desc">Olimpíada Brasileira de Química</p>
+                            </div>
+                        </div>
+                        
+                        <div class="award-card">
+                            <div class="award-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2025_7_title">Participação</h4>
+                                <p class="award-org" data-i18n="award_org_onhb">ONHB</p>
+                                <p class="award-description" data-i18n="award2025_7_desc">Olimpíada Nacional em História do Brasil</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 2023 -->
+                <div class="award-year-group" data-aos="fade-up">
+                    <div class="year-marker">2023</div>
+                    <div class="award-cards">
+                        <div class="award-card">
+                            <div class="award-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2024_2_title">Finalista para Seletiva Internacional</h4>
+                                <p class="award-org" data-i18n="award_org_oba">OBA</p>
+                                <p class="award-description" data-i18n="award2024_2_desc">Olimpíada Brasileira de Astronomia e Astronautica</p>
+                            </div>
+                        </div>
+                        
+                        <div class="award-card">
+                            <div class="award-icon bronze">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2023_2_title">Medalha de Bronze Regional</h4>
+                                <p class="award-org" data-i18n="award2025_5_org">Matemática sem Fronteiras</p>
+                                <p class="award-description" data-i18n="award2025_5_desc">Olimpíada Internacional de Matemática</p>
+                            </div>
+                        </div>
+                        
+                        <div class="award-card">
+                            <div class="award-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="award-content">
+                                <h4 data-i18n="award2025_7_title">Participação</h4>
+                                <p class="award-org" data-i18n="award_org_onhb">ONHB</p>
+                                <p class="award-description" data-i18n="award2025_7_desc">Olimpíada Nacional em História do Brasil</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="section news-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label" data-i18n="newsLabel">Destaque</span>
+                <h2 class="section-title" data-i18n="newsTitle">Na Mídia</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="news-grid">
+                <div class="news-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="news-image">
+                        <img src="images/news_mostratec.jpg" alt="Notícia MOSTRATEC" loading="lazy">
+                        <div class="news-date">Out 2025</div>
+                    </div>
+                    <div class="news-content">
+                        <h3 data-i18n="news1Title">Aluna do IFPR de Umuarama conquista destaque internacional na 40ª Mostratec</h3>
+                        <p class="news-subtitle" data-i18n="news1Subtitle">Estudante conquista reconhecimento em feira internacional de ciências</p>
+                        <a href="https://umuarama.portaldacidade.com/noticias/educacao/aluna-do-ifpr-de-umuarama-conquista-destaque-internacional-na-40a-mostratec-1908" target="_blank" class="news-link">
+                            <span data-i18n="newsReadMore">Ler matéria completa</span> <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="news-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="news-image">
+                        <img src="images/news_fecet.jpg" alt="Notícia FECET" loading="lazy">
+                        <div class="news-date">Set 2025</div>
+                    </div>
+                    <div class="news-content">
+                        <h3 data-i18n="news2Title">Aluna do IFPR conquista prêmio na maior feira de ciência pré-universitária do PR</h3>
+                        <p class="news-subtitle" data-i18n="news2Subtitle">Projeto NEOM reconhecido por inovação e excelência científica</p>
+                        <a href="https://umuarama.portaldacidade.com/noticias/educacao/aluna-do-ifpr-conquista-premio-na-maior-feira-de-ciencia-pre-universitaria-do-pr-2643" target="_blank" class="news-link">
+                            <span data-i18n="newsReadMore">Ler matéria completa</span> <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label" data-i18n="contactLabel">Vamos Conversar</span>
+                <h2 class="section-title" data-i18n="contactTitle">Entre em Contato</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-i18n="contactEmail">Email</h4>
+                            <a href="mailto:amanda.simplicio.contact@gmail.com">amanda.simplicio.contact@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-i18n="contactLocation">Localização</h4>
+                            <p data-i18n="contactLocationText">Umuarama, Paraná, Brasil</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-i18n="contactLinkedIn">LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/amanda-simplicio-dos-santos-sousa-197673336/" target="_blank">Amanda Simplicio</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-i18n="contactInstagram">Instagram</h4>
+                            <a href="https://instagram.com/ams1mp" target="_blank">@ams1mp</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-cta" data-aos="fade-left">
+                    <div class="cta-box">
+                        <i class="fas fa-paper-plane"></i>
+                        <h3 data-i18n="contactInterested">Interessado em colaborar?</h3>
+                        <p data-i18n="contactInterestedText">Estou sempre aberta a novas oportunidades de pesquisa, colaborações acadêmicas e conversas sobre ciência e inovação.</p>
+                        <p class="contact-email-text">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:amanda.simplicio.contact@gmail.com">amanda.simplicio.contact@gmail.com</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Amanda Simplicio</h3>
+                    <p>Estudante de Química | Pesquisadora | Inovadora</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">Sobre</a>
+                    <a href="#research">Pesquisa</a>
+                    <a href="#awards">Prêmios</a>
+                    <a href="#contact">Contato</a>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/amanda-simplicio-dos-santos-sousa-197673336/" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://instagram.com/ams1mp" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="mailto:amanda.simplicio.contact@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Amanda Simplicio. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
